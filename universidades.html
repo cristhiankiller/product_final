@@ -1,0 +1,196 @@
+<div style="display:flex; justify-content:space-between; align-items:center; padding:15px 30px; background:rgba(0,0,0,0.6); color:white;">
+
+    <div>
+        👤 Bienvenido: <strong id="nombreUsuario"></strong>
+    </div>
+
+    <button onclick="cerrarSesion()" style="padding:10px 20px; border:none; border-radius:10px; background:#ff4d4d; color:white; cursor:pointer;">
+        🚪 Cerrar Sesión
+    </button>
+
+</div>
+<section id="lista-universidades">
+<link rel="stylesheet" href="uni.css">
+
+ 
+    <article class="universidad-card">
+        <header class="card-header">
+            <h1>Universidad Milenium</h1>
+        </header>
+        <img src="iniver.webp" class="banner">
+        <div class="info-detalles">
+            <p><strong>Categoría:</strong> Privada</p>
+            <p><strong>Programas:</strong> Ingeniería en Sistemas, Derecho, Criminología, Administración, Psicología</p>
+        </div>
+    </article>
+
+    
+    <article class="universidad-card">
+        <header class="card-header">
+            <h1>UNAM</h1>
+        </header>
+        <img src="images.png" class="banner">
+        <div class="info-detalles">
+            <p><strong>Categoría:</strong> Pública</p>
+            <p><strong>Programas:</strong> Medicina, Derecho, Ingeniería, Psicología, Arquitectura</p>
+        </div>
+    </article>
+
+
+    <article class="universidad-card">
+        <header class="card-header">
+            <h1>IPN</h1>
+        </header>
+        <img src="ipn-2.jpg" class="banner">
+        <div class="info-detalles">
+            <p><strong>Categoría:</strong> Pública</p>
+            <p><strong>Programas:</strong> Ingeniería Mecánica, Sistemas Computacionales, Biotecnología</p>
+        </div>
+    </article>
+
+    
+    <article class="universidad-card">
+        <header class="card-header">
+            <h1>UAM</h1>
+        </header>
+        <img src="variacion7.jpg" class="banner">
+        <div class="info-detalles">
+            <p><strong>Categoría:</strong> Pública</p>
+            <p><strong>Programas:</strong> Diseño, Administración, Derecho, Ciencias Sociales</p>
+        </div>
+    </article>
+
+    
+    <article class="universidad-card">
+        <header class="card-header">
+            <h1>Universidad Iberoamericana</h1>
+        </header>
+        <img src="ibero.png" class="banner">
+        <div class="info-detalles">
+            <p><strong>Categoría:</strong> Privada</p>
+            <p><strong>Programas:</strong> Comunicación, Negocios, Arquitectura</p>
+        </div>
+    </article>
+
+   
+    <article class="universidad-card">
+        <header class="card-header">
+            <h1>Universidad Anáhuac</h1>
+        </header>
+        <img src="anagauk.png" class="banner">
+        <div class="info-detalles">
+            <p><strong>Categoría:</strong> Privada</p>
+            <p><strong>Programas:</strong> Derecho, Medicina, Administración</p>
+        </div>
+    </article>
+
+  
+    <article class="universidad-card">
+        <header class="card-header">
+            <h1>Tecnológico de Monterrey</h1>
+        </header>
+        <img src="monterrey-1.jpg" class="banner">
+        <div class="info-detalles">
+            <p><strong>Categoría:</strong> Privada</p>
+            <p><strong>Programas:</strong> Ingeniería, Negocios, Tecnología</p>
+        </div>
+    </article>
+
+    
+    <article class="universidad-card">
+        <header class="card-header">
+            <h1>UAEM</h1>
+        </header>
+        <img src="uaem.svg" class="banner">
+        <div class="info-detalles">
+            <p><strong>Categoría:</strong> Pública</p>
+            <p><strong>Programas:</strong> Ciencias, Derecho, Administración</p>
+        </div>
+    </article>
+
+ 
+    <article class="universidad-card">
+        <header class="card-header">
+            <h1>UPN</h1>
+        </header>
+        <img src="upn.png" class="banner">
+        <div class="info-detalles">
+            <p><strong>Categoría:</strong> Pública</p>
+            <p><strong>Programas:</strong> Educación, Psicología</p>
+        </div>
+    </article>
+
+    
+    <article class="universidad-card">
+        <header class="card-header">
+            <h1>UVM</h1>
+        </header>
+        <img src="uvm.png" class="banner">
+        <div class="info-detalles">
+            <p><strong>Categoría:</strong> Privada</p>
+            <p><strong>Programas:</strong> Medicina, Negocios, Ingeniería</p>
+        </div>
+    </article>
+
+</section>
+<section id="registro">
+
+    <h2>Registro de Interés</h2>
+
+    <form id="formulario">
+
+        <div class="form-group">
+            <label>Nombre completo:</label>
+            <input type="text" id="nombre" required>
+        </div>
+
+        <div class="form-group">
+            <label>Edad:</label>
+            <input type="number" id="edad" min="15" max="100" required>
+        </div>
+
+        <div class="form-group">
+            <label>Universidad que te interesa:</label>
+            <select id="universidad" required>
+                <option value="">Selecciona una opción</option>
+                <option>Universidad Milenium</option>
+                <option>UNAM</option>
+                <option>IPN</option>
+                <option>UAM</option>
+                <option>Universidad Iberoamericana</option>
+                <option>Universidad Anáhuac</option>
+                <option>Tecnológico de Monterrey</option>
+                <option>UAEM</option>
+                <option>UPN</option>
+                <option>UVM</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>Carrera que deseas:</label>
+            <input type="text" id="carrera" required>
+        </div>
+
+        <button type="submit">Registrar</button>
+
+        <p id="mensaje"></p>
+
+    </form>
+
+</section>
+<script>
+const usuarioActivo = localStorage.getItem("usuarioActivo");
+
+// 🚫 Si no hay usuario → regresa al login
+if (!usuarioActivo) {
+    window.location.href = "index.html";
+} else {
+    document.getElementById("nombreUsuario").textContent = usuarioActivo;
+}
+
+// 🔓 Cerrar sesión
+function cerrarSesion() {
+    localStorage.removeItem("usuarioActivo");
+    window.location.href = "index.html";
+}
+</script>
